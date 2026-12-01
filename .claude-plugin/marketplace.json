@@ -6,8 +6,8 @@
     {
       "name": "jobsearch-os",
       "source": "./plugins/jobsearch-os",
-      "description": "Setup interview, on-demand Gmail and Calendar syncs into a Google Sheet tracker, application drafting, interview prep briefs and thank-you drafts.",
-      "version": "0.3.0",
+      "description": "Setup interview, on-demand Gmail and Calendar syncs into a Google Sheet tracker, application drafting, job-alert scouting, interview prep briefs and thank-you drafts.",
+      "version": "0.4.0",
       "license": "CC-BY-NC-4.0"
     }
   ]

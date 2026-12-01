@@ -17,6 +17,7 @@ JobSearch OS runs your job search with Claude and the Google apps you already us
 | `/setup` | Interviews you one question at a time, saves your settings as a "JobSearch OS Settings" Google Doc, and builds your tracker Google Sheet with a Dashboard and Legend |
 | `/run` | Sweeps your Gmail job label and calendar, updates the tracker in place, flags likely ghosted applications, and lists anything it couldn't classify |
 | `/apply` | Archives the job description (referrals too, with the referrer's name and contact details logged in the tracker), checks fit, recommends and tailors a resume, drafts or reviews your cover letter, and updates the tracker after you apply |
+| `/scout` | Reviews new job-alert emails, reads the postings, scores each 1 to 10 against your settings, and lists the ones at or above your threshold (default 7). Never applies for you. |
 | `/prep` | Builds an interview prep brief as a Google Doc and adds a mock interview block to your calendar |
 | `/thanks` | Drafts one thank-you email per interviewer in Gmail and adds a 20-minute review block |
 | `jobsearch-os-rules` | The standing rules every other skill follows (loads automatically) |
@@ -27,6 +28,7 @@ JobSearch OS runs your job search with Claude and the Google apps you already us
 2. Run `/setup` and answer the questions.
 3. Run `/run` with a wide window, for example "Run, last 90 days".
 4. After that, type "Run" whenever you want an update.
+5. Optional: type `/scout` to review new job alerts, or set up a scheduled task in Claude that runs `/scout` at the times you choose.
 
 Your settings live in the "JobSearch OS Settings" Google Doc in your Drive year folder. Edit it any time, or run `/setup` again.
 

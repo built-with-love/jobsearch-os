@@ -25,6 +25,11 @@ TRACKER
 GMAIL
 - Job label: [label name]
 
+SCOUT
+- Job alert sources: [for example LinkedIn, Indeed, Glassdoor, Kforce, Aquent, hackajob, company career alerts]
+- Fit threshold: [7] out of 10
+- Scout log: JobSearch OS Scout Log (Google Doc in the year folder)
+
 DRIVE
 - Year folder ID: [folder ID]
 - Subfolders: Rejected, Inactive

@@ -5,7 +5,7 @@ description: >
   "configure my job search", "start my job search setup", "build my job tracker",
   or wants to create or change their JobSearch OS settings, tracker sheet or Drive folders.
 metadata:
-  version: "0.3.0"
+  version: "0.4.0"
 ---
 
 # Set up JobSearch OS
@@ -17,7 +17,7 @@ Interview the user, save their settings, and build the tracker. Read the `jobsea
 - **One request per message.** Ask one thing, wait for the answer, then move on. Never bundle two questions.
 - **Pre-fill first, then confirm.** Before asking a field marked *Look up* below, search the user's connected accounts for the answer. If you find it, ask the user to confirm it ("I found the Gmail label `Jobs`. Use it?") instead of asking them to type it. If you find several candidates, offer them as choices. If you find nothing, ask the question normally.
 - **Tappable choices with a recommended default.** For a field marked *Choices*, offer two to four options with the recommended one first and labeled "(Recommended)". Use the client's multiple-choice question tool when one is available; otherwise list the options as a short numbered list. The user can always tap an option or type their own answer.
-- **A short running tally.** After each answer, show one compact line of progress, for example: `Captured 9 of 30: name, roles, level, locations, pay floor, email, portfolio, LinkedIn, Gmail label. Next: statuses.` Keep it to one or two lines.
+- **A short running tally.** After each answer, show one compact line of progress, for example: `Captured 9 of 32: name, roles, level, locations, pay floor, email, portfolio, LinkedIn, Gmail label. Next: statuses.` Keep it to one or two lines.
 - **Take extra answers when given.** If the user answers more than one field at once, record every field they answered, show them in the tally, and skip those questions. Never re-ask something already answered.
 - **"default" and "skip".** Tell the user at the start that "default" takes the recommended answer and "skip" leaves a field for later.
 
@@ -52,6 +52,10 @@ Tracking
 11. Ghosted window. *Choices*: 60 days (Recommended), 30 days, 45 days, 90 days.
 
 Then state, without asking, that syncs run only when the user says "Run".
+
+Scouting
+- Job alert sources. *Look up*: senders of job-alert emails in the last 30 days across all the user's addresses (LinkedIn, Indeed, Glassdoor, staffing firms, company career alerts). Offer what was found to confirm, as one list.
+- Fit threshold for `/scout`. *Choices*: 7 out of 10 (Recommended), 6, 8.
 
 Writing
 12. Writing samples. *Look up*: cover letters in Drive (titles containing "cover letter" or "Cover-Letter"). Offer the two or three most recent to confirm, or ask the user to share some.
