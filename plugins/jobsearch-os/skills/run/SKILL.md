@@ -5,7 +5,7 @@ description: >
   "sync my job search", "update my tracker", "check my job emails", "any new rejections?",
   or asks for a refresh of application statuses from Gmail and Calendar.
 metadata:
-  version: "0.4.0"
+  version: "0.5.0"
 ---
 
 # Run a JobSearch OS sync
@@ -30,6 +30,7 @@ Sweep Gmail and Calendar and bring the tracker up to date. Read the `jobsearch-o
 2. Match each item to a row by company and role. Create a row for a new application only when there is a clear confirmation.
 3. Apply status changes using only the statuses in the settings. Set Status Date. Increment Interview Rounds when a new round is scheduled or completed, if that column exists. Tag completed interview rows as Interviewed.
 4. Flag rows with no response past the ghosted window.
+   When a new application row matches a Scouted tab row (same company and role) still marked New, set that Scouted row to Applied.
 5. Write the changes, read the sheet back, and confirm the Dashboard still calculates.
 6. Record the sync date in the settings doc as "Last sync: [date]".
 

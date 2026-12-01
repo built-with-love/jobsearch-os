@@ -5,7 +5,7 @@ description: >
   "configure my job search", "start my job search setup", "build my job tracker",
   or wants to create or change their JobSearch OS settings, tracker sheet or Drive folders.
 metadata:
-  version: "0.4.0"
+  version: "0.5.0"
 ---
 
 # Set up JobSearch OS
@@ -17,7 +17,7 @@ Interview the user, save their settings, and build the tracker. Read the `jobsea
 - **One request per message.** Ask one thing, wait for the answer, then move on. Never bundle two questions.
 - **Pre-fill first, then confirm.** Before asking a field marked *Look up* below, search the user's connected accounts for the answer. If you find it, ask the user to confirm it ("I found the Gmail label `Jobs`. Use it?") instead of asking them to type it. If you find several candidates, offer them as choices. If you find nothing, ask the question normally.
 - **Tappable choices with a recommended default.** For a field marked *Choices*, offer two to four options with the recommended one first and labeled "(Recommended)". Use the client's multiple-choice question tool when one is available; otherwise list the options as a short numbered list. The user can always tap an option or type their own answer.
-- **A short running tally.** After each answer, show one compact line of progress, for example: `Captured 9 of 32: name, roles, level, locations, pay floor, email, portfolio, LinkedIn, Gmail label. Next: statuses.` Keep it to one or two lines.
+- **A short running tally.** After each answer, show one compact line of progress, for example: `Captured 9 of 34: name, roles, level, locations, pay floor, email, portfolio, LinkedIn, Gmail label. Next: statuses.` Keep it to one or two lines.
 - **Take extra answers when given.** If the user answers more than one field at once, record every field they answered, show them in the tally, and skip those questions. Never re-ask something already answered.
 - **"default" and "skip".** Tell the user at the start that "default" takes the recommended answer and "skip" leaves a field for later.
 
@@ -54,8 +54,10 @@ Tracking
 Then state, without asking, that syncs run only when the user says "Run".
 
 Scouting
-- Job alert sources. *Look up*: senders of job-alert emails in the last 30 days across all the user's addresses (LinkedIn, Indeed, Glassdoor, staffing firms, company career alerts). Offer what was found to confirm, as one list.
+- Job alert sources. *Look up*: senders of job-alert emails in the last 30 days across all the user's addresses. *Choices*: All the sources found (Recommended, and list them); The found sources plus LinkedIn, Indeed and Glassdoor if any are missing; Let me pick. If nothing is found, recommend LinkedIn, Indeed and Glassdoor job alerts, and suggest the user turn on alerts there for their target roles.
 - Fit threshold for `/scout`. *Choices*: 7 out of 10 (Recommended), 6, 8.
+- When to scout. *Choices*: Twice a day, morning and mid-afternoon (Recommended); Once a day in the morning; Weekdays only, morning; Only when I ask.
+- Scout times, only if the user chose a schedule. *Choices* in the user's time zone: 7am and 3pm (Recommended for twice a day), 8am and 4pm, Custom. For once a day: 7am (Recommended), 8am, Custom.
 
 Writing
 12. Writing samples. *Look up*: cover letters in Drive (titles containing "cover letter" or "Cover-Letter"). Offer the two or three most recent to confirm, or ask the user to share some.
@@ -95,9 +97,10 @@ Every job description is archived, including referrals. Do not ask about skippin
 
 ## Build the tracker
 
-1. Explain that the tracker always includes the core columns from `references/tracker-spec.md`, including Referral Contact.
+1. Explain that the tracker always includes the core columns from `references/tracker-spec.md`, including Referral Contact, and a Scouted tab for `/scout` matches.
 2. Offer the optional columns one at a time, each as a tappable Yes or No question, in the order listed in the spec. Before the first one, tell the user they can answer "all" or "none" to settle the rest at once. Keep the running tally for this part too.
-3. Create a Google Sheet named `[Year]_Job_Applications` in the year folder with three tabs. Follow `references/tracker-spec.md`.
+3. Create a Google Sheet named `[Year]_Job_Applications` in the year folder with four tabs: Applications, Scouted, Dashboard and Legend. Follow `references/tracker-spec.md`. Use open-ended ranges in every Dashboard formula so new rows are always counted.
 4. Read the sheet back and confirm the Dashboard formulas calculate.
 5. Write the new Sheet ID into the settings doc, replacing the placeholder, and read it back.
-6. Tell the user setup is done and suggest a first sync: "Run, last 90 days."
+6. Set up scouting if the user chose a schedule. If this client can create scheduled tasks, create one per scout time: a recurring task in the user's time zone whose prompt says to run the JobSearch OS `/scout` skill, with push notifications on. Set it a few minutes before the hour, because runs at the top of the hour can be delayed, and tell the user the exact times. If scheduled tasks aren't available here, tell the user how to add one in Claude that runs `/scout` at their chosen times, and that they can type `/scout` any time.
+7. Tell the user setup is done and suggest a first sync: "Run, last 90 days."

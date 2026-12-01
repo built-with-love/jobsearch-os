@@ -28,6 +28,8 @@ GMAIL
 SCOUT
 - Job alert sources: [for example LinkedIn, Indeed, Glassdoor, Kforce, Aquent, hackajob, company career alerts]
 - Fit threshold: [7] out of 10
+- Schedule: [twice a day at 7am and 3pm / once a day at 7am / weekdays at 7am / only when I ask]
+- Matches go to: the Scouted tab in the tracker
 - Scout log: JobSearch OS Scout Log (Google Doc in the year folder)
 
 DRIVE

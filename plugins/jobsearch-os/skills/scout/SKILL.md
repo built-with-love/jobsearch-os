@@ -5,14 +5,14 @@ description: >
   "check my job alerts", "any good postings today?", "find roles that fit me",
   "review my job alert emails", or when a scheduled task asks for a JobSearch OS scout.
 metadata:
-  version: "0.4.0"
+  version: "0.5.0"
 ---
 
 # Scout: surface postings worth a look
 
 Review new job-alert emails, read the postings, score each one against the user's settings, and list only the ones at or above the fit threshold. Read the `jobsearch-os-rules` skill first and load the user's settings.
 
-Scouting only brings postings to the user's attention. Never apply, never add a row to the tracker, never draft a cover letter, and never contact anyone. The user decides what moves on to `/apply`.
+Scouting only brings postings to the user's attention. Never apply, never add or change rows on the Applications tab, never draft a cover letter, and never contact anyone. The one tracker change `/scout` makes is adding matches to the Scouted tab. The user decides what moves on to `/apply`.
 
 ## 1. Window and sources
 
@@ -28,7 +28,7 @@ Scouting only brings postings to the user's attention. Never apply, never add a 
 ## 2. Pull the postings
 
 1. Read each alert email in full. Many alerts hold several postings; list every one: company, role title, location, salary if shown, and the posting link.
-2. Drop postings already in the scout log, and postings whose company and role already appear in the tracker.
+2. Drop postings already in the scout log, already on the Scouted tab (same link, or same company and role), or already on the Applications tab.
 3. Drop clear mismatches before opening anything: wrong level (for example internships or associate roles when the user targets director level), a location the settings rule out, or a posted maximum salary below the pay floor.
 4. For each remaining posting, open the full job description with web fetch. Company career sites (Greenhouse, Lever, Ashby, most Workday and SmartRecruiters pages) usually load. LinkedIn, Indeed and Glassdoor job pages often block automated reading or need a sign-in. When the page won't load, look for the same role on the company's own careers site. If that fails too, score from the email text and mark the result "JD not reviewed".
 
@@ -56,6 +56,12 @@ Then one line: how many postings were reviewed, how many scored below the thresh
 
 If nothing meets the threshold, say so in one line with the counts. Do not list low scorers unless the user asks.
 
-## 5. Log
+## 5. Scouted tab
+
+Read the tracker's Scouted tab. If it doesn't exist, follow "Upgrading an older tracker" in `../setup/references/tracker-spec.md`; if the user declines, skip this step and say matches are in the report and the scout log only.
+
+Append one row per posting at or above the threshold: Date Found (today), Company, Role, Score, Why It Fits (one line), Main Gap (one line), Link, Source, JD Reviewed? (Yes or No), Status New, Notes (location and salary if known). Write below the last filled row. Never overwrite or change existing rows; the user may have edited them. Read the tab back and confirm the Dashboard's Scouting block still calculates. Add the number of rows added to the report's closing line.
+
+## 6. Log
 
 Append every reviewed posting (all scores, not just matches) to the scout log, and update "Last scout" to the current time. Read the log back to confirm.

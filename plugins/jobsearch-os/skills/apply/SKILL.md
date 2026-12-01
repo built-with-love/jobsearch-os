@@ -6,7 +6,7 @@ description: >
   "tailor my resume", "which resume should I use", "archive this job description",
   "I got a referral", or "answer these application questions".
 metadata:
-  version: "0.4.0"
+  version: "0.5.0"
 ---
 
 # Apply: archive, fit, resume and cover letter
@@ -57,3 +57,5 @@ Draft application question answers the same way, one question at a time. Confirm
 ## 6. Track
 
 After the user says they have applied, add or update the tracker row: Date Applied, Status Applied, Source, Cover Letter, JD Archive link, Salary Range and any other chosen columns. For a referral, set Source to Referral and fill Referral Contact with the referrer's name and contact details, for example `Jane Doe, jane@example.com`. If the tracker has no Referral Contact column, follow "Adding Referral Contact to an older tracker" in `../setup/references/tracker-spec.md`. Read the row back to confirm.
+
+If the role is on the Scouted tab (same link, or same company and role), set its Status to Applied and read it back.
