@@ -32,6 +32,15 @@ JobSearch OS runs your job search with Claude and the Google apps you already us
 
 Your settings live in the "JobSearch OS Settings" Google Doc in your Drive year folder. Edit it any time, or run `/setup` again.
 
+### Scout notifications
+
+Scheduled scouts send a push notification when they find new matches. To get them, allow notifications for the Claude app:
+
+- **Phone:** in your phone's settings, find Claude under Notifications and turn notifications on. On iPhone that's Settings, then Notifications, then Claude. On Android, it's Settings, then Apps, then Claude, then Notifications.
+- **Desktop:** allow notifications for the Claude desktop app in your computer's notification settings.
+
+Runs with no new matches stay quiet. Even with notifications off, every match is still added to the Scouted tab in your tracker, and each run's full report is in the scheduled task's run history.
+
 ## Guardrails
 
 - Nothing is sent, submitted, deleted or trashed without your explicit request.

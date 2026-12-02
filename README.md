@@ -19,6 +19,10 @@ Then connect Gmail, Google Calendar, Google Drive, Google Docs and Google Sheets
 
 See [the plugin README](plugins/jobsearch-os/README.md) for what each skill does.
 
+## Scout notifications
+
+Scheduled scouts send a push notification when they find new matches, but only if notifications are allowed for the Claude app. On iPhone, go to Settings, then Notifications, then Claude. On Android, go to Settings, then Apps, then Claude, then Notifications. On a computer, allow notifications for the Claude desktop app. Matches are added to the Scouted tab in your tracker either way.
+
 ## Updating
 
 The current version is listed in `plugins/jobsearch-os/.claude-plugin/plugin.json`.

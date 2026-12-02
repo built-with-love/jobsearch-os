@@ -5,7 +5,7 @@ description: >
   "check my job alerts", "any good postings today?", "find roles that fit me",
   "review my job alert emails", or when a scheduled task asks for a JobSearch OS scout.
 metadata:
-  version: "0.5.0"
+  version: "0.5.1"
 ---
 
 # Scout: surface postings worth a look
@@ -55,6 +55,8 @@ List postings at or above the threshold, highest score first. For each one:
 Then one line: how many postings were reviewed, how many scored below the threshold, and how many couldn't be opened. Offer `/apply` for any match.
 
 If nothing meets the threshold, say so in one line with the counts. Do not list low scorers unless the user asks.
+
+When running as a scheduled task and at least one posting met the threshold, send one push notification if a notification tool is available: one line under 200 characters, for example "Job scout: 3 new matches. Top: 8/10 Acme, Director of Product. See the Scouted tab." Send none when nothing met the threshold.
 
 ## 5. Scouted tab
 

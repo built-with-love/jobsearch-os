@@ -7,7 +7,7 @@ description: >
   "what's the status of my applications", or before running any other JobSearch OS skill
   (setup, run, apply, prep, thanks). It holds the standing rules and how to load the user's settings.
 metadata:
-  version: "0.5.0"
+  version: "0.5.1"
 ---
 
 # JobSearch OS: standing rules

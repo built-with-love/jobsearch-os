@@ -5,7 +5,7 @@ description: >
   "configure my job search", "start my job search setup", "build my job tracker",
   or wants to create or change their JobSearch OS settings, tracker sheet or Drive folders.
 metadata:
-  version: "0.5.0"
+  version: "0.5.1"
 ---
 
 # Set up JobSearch OS
@@ -102,5 +102,5 @@ Every job description is archived, including referrals. Do not ask about skippin
 3. Create a Google Sheet named `[Year]_Job_Applications` in the year folder with four tabs: Applications, Scouted, Dashboard and Legend. Follow `references/tracker-spec.md`. Use open-ended ranges in every Dashboard formula so new rows are always counted.
 4. Read the sheet back and confirm the Dashboard formulas calculate.
 5. Write the new Sheet ID into the settings doc, replacing the placeholder, and read it back.
-6. Set up scouting if the user chose a schedule. If this client can create scheduled tasks, create one per scout time: a recurring task in the user's time zone whose prompt says to run the JobSearch OS `/scout` skill, with push notifications on. Set it a few minutes before the hour, because runs at the top of the hour can be delayed, and tell the user the exact times. If scheduled tasks aren't available here, tell the user how to add one in Claude that runs `/scout` at their chosen times, and that they can type `/scout` any time.
+6. Set up scouting if the user chose a schedule. If this client can create scheduled tasks, create one per scout time: a recurring task in the user's time zone whose prompt says to run the JobSearch OS `/scout` skill, with push notifications on. Set it a few minutes before the hour, because runs at the top of the hour can be delayed, and tell the user the exact times. Remind them that notifications only arrive if they're allowed for the Claude app on their phone or computer. If scheduled tasks aren't available here, tell the user how to add one in Claude that runs `/scout` at their chosen times, and that they can type `/scout` any time.
 7. Tell the user setup is done and suggest a first sync: "Run, last 90 days."
