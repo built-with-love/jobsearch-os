@@ -32,6 +32,18 @@ Date Found, Company, Role, Score (of 10), Why It Fits, Main Gap, Link, Source, J
 - Status is a dropdown: New, Applied, Passed. `/scout` adds rows as New. The user, `/apply` or `/run` sets Applied; the user sets Passed.
 - Freeze the header row and wrap Why It Fits and Main Gap.
 
+## Offers tab
+
+Holds offers, one row per offer version. Columns, in this order:
+Company, Role, Date Received, Decision Deadline, Base Salary, Target Bonus, Annual Equity Value, Sign-On Bonus, First-Year Total, Annual Total, Title and Level, Location and Remote, Start Date, Status, Offer Doc, Notes
+
+- Date Received, Decision Deadline and Start Date are dates.
+- Base Salary, Target Bonus, Annual Equity Value and Sign-On Bonus are currency. Target Bonus is the amount at target, not a percent. Annual Equity Value is blank when the equity is not valued.
+- First-Year Total is a formula: Base + Target Bonus + Annual Equity Value + Sign-On Bonus, treating blanks as zero.
+- Annual Total is a formula: Base + Target Bonus + Annual Equity Value.
+- Status is a dropdown: Reviewing, Negotiating, Accepted, Declined, Expired.
+- Offer Doc links the `Offer_[CompanyName]` Google Doc. Notes keeps earlier terms after a counter.
+
 ## Dashboard tab
 
 Live formulas (no pasted values). Use open-ended ranges, for example `'Applications'!$D$2:$D`, never a range that stops at the current last row, so new rows are always counted:
@@ -41,6 +53,7 @@ Live formulas (no pasted values). Use open-ended ranges, for example `'Applicati
 - Response rate (applications with any reply / total) and rejection rate
 - Count of stale applications with no response past the ghosted window
 - Counts for chosen optional columns, such as cover letters written and total interview rounds
+- An Offers block: offers received, open offers (Reviewing or Negotiating), the nearest open decision deadline, and the highest Annual Total among open offers
 - A Scouting block: matches found, New, Applied, Passed, and the apply rate from scouting (Applied divided by matches found, shown as 0% when there are no matches)
 
 ## Legend tab
@@ -49,7 +62,7 @@ A color key with one color per status in the settings. Suggested: pink or red fo
 
 ## Upgrading an older tracker
 
-Trackers built before version 0.5.0 may have no Scouted tab, and their Dashboard formulas may stop at a fixed row. When `/scout` first needs the Scouted tab, ask the user once whether to add it and the Dashboard's Scouting block. If the Dashboard ranges stop at a fixed row, offer to extend them to open-ended ranges. After any change, read the Dashboard back and confirm the existing numbers did not change.
+Trackers built before version 0.5.0 may have no Scouted tab, and trackers built before 0.6.0 no Offers tab. Their Dashboard formulas may also stop at a fixed row. When `/scout` first needs the Scouted tab, or `/offer` the Offers tab, ask the user once whether to add it and its Dashboard block. If the Dashboard ranges stop at a fixed row, offer to extend them to open-ended ranges. After any change, read the Dashboard back and confirm the existing numbers did not change.
 
 ## Adding Referral Contact to an older tracker
 

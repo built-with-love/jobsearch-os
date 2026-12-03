@@ -19,6 +19,7 @@ JobSearch OS runs your job search with Claude and the Google apps you already us
 | `/apply` | Archives the job description (referrals too, with the referrer's name and contact details logged in the tracker), checks fit, recommends and tailors a resume, drafts or reviews your cover letter, and updates the tracker after you apply |
 | `/scout` | Reviews new job-alert emails, reads the postings, scores each 1 to 10 against your settings, lists the ones at or above your threshold (default 7) and adds them to a Scouted tab in your tracker. `/setup` can schedule it (default twice a day, 7am and 3pm). Never applies for you. |
 | `/prep` | Builds an interview prep brief as a Google Doc and adds a mock interview block to your calendar |
+| `/offer` | Captures an offer's terms in an Offers tab, puts the decision deadline on your calendar, compares offers against your ranked priorities, and drafts negotiation talking points and a counter for you to send. Never accepts, declines or sends for you. |
 | `/thanks` | Drafts one thank-you email per interviewer in Gmail and adds a 20-minute review block |
 | `jobsearch-os-rules` | The standing rules every other skill follows (loads automatically) |
 

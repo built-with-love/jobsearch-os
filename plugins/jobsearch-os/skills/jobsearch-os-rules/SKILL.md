@@ -7,7 +7,7 @@ description: >
   "what's the status of my applications", or before running any other JobSearch OS skill
   (setup, run, apply, prep, thanks). It holds the standing rules and how to load the user's settings.
 metadata:
-  version: "0.5.1"
+  version: "0.6.0"
 ---
 
 # JobSearch OS: standing rules
@@ -49,7 +49,7 @@ If a setting a task needs is still a placeholder (for example, the tracker Sheet
 - Sweep the Gmail label from the settings. Pair the label sweep with keyword searches (application, received, interview, schedule, unfortunately, regret, other candidates, moving forward), and periodically re-run the rejection-language search even when not asked.
 - Read full email bodies and sender display names, not just domains, because applicant tracking system (ATS) confirmations often hide the real company.
 - Size each search window to the gap since the last sync, unless the user gives one.
-- Create calendar events only for mock interviews and draft-review blocks, using the timing rules in the settings.
+- Create calendar events only for mock interviews, draft-review blocks, offer deadlines and offer decision blocks, using the timing rules in the settings.
 
 ## 5. Writing rules
 

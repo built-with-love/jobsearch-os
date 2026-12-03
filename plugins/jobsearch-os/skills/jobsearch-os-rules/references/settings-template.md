@@ -51,6 +51,9 @@ WRITING
 - Banned words and phrases: [list]
 - Claims I won't make: [list]
 
+OFFERS
+- Priorities, ranked: [set the first time /offer compares offers]
+
 APPROVALS AND WORKING STYLE
 - Never without asking: [for example sending email, deleting files, submitting applications]
 - Edits: [targeted edits or full rewrites]

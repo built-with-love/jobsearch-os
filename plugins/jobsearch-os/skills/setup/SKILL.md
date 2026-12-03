@@ -5,7 +5,7 @@ description: >
   "configure my job search", "start my job search setup", "build my job tracker",
   or wants to create or change their JobSearch OS settings, tracker sheet or Drive folders.
 metadata:
-  version: "0.5.1"
+  version: "0.6.0"
 ---
 
 # Set up JobSearch OS
@@ -48,7 +48,7 @@ Contact and links
 9. Gmail label for job mail. Already confirmed in "Before starting" unless skipped.
 
 Tracking
-10. Statuses to track. *Choices*: Applied, Interviewing, Interviewed, Offer, Rejected, Inactive, Withdrew (Recommended); a shorter set of Applied, Interviewing, Offer, Rejected; Custom.
+10. Statuses to track. *Choices*: Applied, Interviewing, Interviewed, Offer, Rejected, Inactive, Withdrew (Recommended); a shorter set of Applied, Interviewing, Offer, Rejected; Custom. Keep Offer in any custom list, because `/offer` uses it.
 11. Ghosted window. *Choices*: 60 days (Recommended), 30 days, 45 days, 90 days.
 
 Then state, without asking, that syncs run only when the user says "Run".
@@ -97,9 +97,9 @@ Every job description is archived, including referrals. Do not ask about skippin
 
 ## Build the tracker
 
-1. Explain that the tracker always includes the core columns from `references/tracker-spec.md`, including Referral Contact, and a Scouted tab for `/scout` matches.
+1. Explain that the tracker always includes the core columns from `references/tracker-spec.md`, including Referral Contact, a Scouted tab for `/scout` matches, and an Offers tab for `/offer`.
 2. Offer the optional columns one at a time, each as a tappable Yes or No question, in the order listed in the spec. Before the first one, tell the user they can answer "all" or "none" to settle the rest at once. Keep the running tally for this part too.
-3. Create a Google Sheet named `[Year]_Job_Applications` in the year folder with four tabs: Applications, Scouted, Dashboard and Legend. Follow `references/tracker-spec.md`. Use open-ended ranges in every Dashboard formula so new rows are always counted.
+3. Create a Google Sheet named `[Year]_Job_Applications` in the year folder with five tabs: Applications, Scouted, Offers, Dashboard and Legend. Follow `references/tracker-spec.md`. Use open-ended ranges in every Dashboard formula so new rows are always counted.
 4. Read the sheet back and confirm the Dashboard formulas calculate.
 5. Write the new Sheet ID into the settings doc, replacing the placeholder, and read it back.
 6. Set up scouting if the user chose a schedule. If this client can create scheduled tasks, create one per scout time: a recurring task in the user's time zone whose prompt says to run the JobSearch OS `/scout` skill, with push notifications on. Set it a few minutes before the hour, because runs at the top of the hour can be delayed, and tell the user the exact times. Remind them that notifications only arrive if they're allowed for the Claude app on their phone or computer. If scheduled tasks aren't available here, tell the user how to add one in Claude that runs `/scout` at their chosen times, and that they can type `/scout` any time.
