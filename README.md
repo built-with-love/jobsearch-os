@@ -2,7 +2,7 @@
 
 This plugin has a new name and a new home.
 
-- **Plugin and source:** [github.com/built-with-love/wellsought](https://github.com/built-with-love/wellsought)
+- **Plugin and source:** [github.com/built-with-love/wellsought-plugin](https://github.com/built-with-love/wellsought-plugin)
 - **Website and full story:** [wellsought.kevinsegedi.com](https://wellsought.kevinsegedi.com)
 
 Wellsought is the same plugin with the same commands, plus job-alert scouting and offer support. Your settings doc, tracker and Drive folders keep working.
@@ -10,10 +10,10 @@ Wellsought is the same plugin with the same commands, plus job-alert scouting an
 ## Switching over
 
 1. Remove this marketplace. In the Claude desktop app, open Customize, then Plugins, and remove `built-with-love/jobsearch-os`. In Claude Code, run `/plugin marketplace remove jobsearch-os`.
-2. Add the new one. In the desktop app, add the marketplace `built-with-love/wellsought` and install Wellsought. In Claude Code:
+2. Add the new one. In the desktop app, add the marketplace `built-with-love/wellsought-plugin` and install Wellsought. In Claude Code:
 
 ```
-/plugin marketplace add built-with-love/wellsought
+/plugin marketplace add built-with-love/wellsought-plugin
 /plugin install wellsought@wellsought
 ```
 
