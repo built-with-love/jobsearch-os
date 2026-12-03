@@ -5,7 +5,7 @@ description: >
   "compare my offers", "should I take this offer", "help me negotiate", "counter this offer",
   "when is my offer deadline", "accept the offer", "decline the offer", or shares an offer letter.
 metadata:
-  version: "0.6.0"
+  version: "0.6.1"
 ---
 
 # Offers: capture, compare, negotiate, decide
@@ -27,7 +27,7 @@ The user makes every decision about an offer. Claude organizes the numbers, draf
    7. Start date
    8. Decision deadline (date and time)
    9. Benefits worth noting: 401(k) match, health premiums, paid time off, learning budget, relocation. Accept "standard" or "unknown".
-3. Set the application row's status to Offer if the settings include it, and set Status Date. Read it back.
+3. On the application row, set Status to Offer, set Status Date and Offer Date, and fill Offer Details with a one-line summary (base, bonus, equity per year, remote terms, deadline). Read it back. If those columns or statuses are missing, follow "Upgrading an older tracker" in `../setup/references/tracker-spec.md`.
 4. Add the offer to the tracker's Offers tab (see `../setup/references/tracker-spec.md`). If the tab doesn't exist, follow "Upgrading an older tracker" in that file.
 5. Save the offer letter, or a summary of the offer email, as a Google Doc in the company folder titled `Offer_[CompanyName]`.
 
@@ -58,11 +58,11 @@ Run this when there are two or more offers, or when the user wants to weigh one 
    - A counter email or call script in the user's voice, following their writing rules.
    - Never mention a competing offer the user does not have, never invent a number, and never misstate the user's current or past pay.
 4. Save the counter as a Gmail draft only if the user asks. Never send it.
-5. After the employer responds, update the Offers tab with the new terms and keep the earlier terms in Notes.
+5. After the employer responds, update the Offers tab with the new terms, keep the earlier terms in Notes, and refresh Offer Details on the application row.
 
 ## 5. Decide
 
 When the user decides:
-1. Update the Offers tab status (Accepted, Declined or Expired) and the application row's status. Read both back.
+1. Update the Offers tab status (Accepted, Declined, Expired or Rescinded) and the application row: Accepted when accepted, Declined Offer when declined. For an expired or rescinded offer, ask the user which status to use. Set Status Date and read both back.
 2. If the user asks, draft the acceptance or a gracious decline as a Gmail draft for them to review and send.
 3. If they accepted, offer to draft a short note to each company still in process, withdrawing politely, and to set those rows to Withdrew once the user sends them. Offer to pause any scheduled scouts.

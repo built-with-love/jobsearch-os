@@ -6,7 +6,7 @@ description: >
   "tailor my resume", "which resume should I use", "archive this job description",
   "I got a referral", or "answer these application questions".
 metadata:
-  version: "0.6.0"
+  version: "0.6.1"
 ---
 
 # Apply: archive, fit, resume and cover letter

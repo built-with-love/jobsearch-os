@@ -3,11 +3,13 @@
 ## Applications tab
 
 Core columns, always included, in this order:
-Company, Role, Date Applied, Status, Rejected?, Source, Referral Contact, Notes, Status Date, Days to Status
+Company, Role, Date Applied, Status, Rejected?, Source, Referral Contact, Notes, Status Date, Days to Status, Offer Date, Offer Details
 
 - Date Applied and Status Date are dates.
 - Days to Status is a formula (Status Date minus Date Applied) formatted as a plain number.
 - Source is Referral or Portal (or the job board name).
+- Status is a dropdown of the statuses in the settings, not strict, so an unlisted value shows a warning instead of being refused.
+- Offer Date is a date. Offer Details is a one-line summary, for example `$195K base, 15% bonus, $40K/yr RSUs, remote. Deadline 2026-12-12.` Both stay blank until an offer arrives.
 - Referral Contact holds the referrer's name and contact details (email, phone or LinkedIn URL), for example `Jane Doe, jane@example.com`. Leave it blank for non-referral applications.
 - Add the optional columns the user chose after the core columns.
 
@@ -48,7 +50,8 @@ Company, Role, Date Received, Decision Deadline, Base Salary, Target Bonus, Annu
 
 Live formulas (no pasted values). Use open-ended ranges, for example `'Applications'!$D$2:$D`, never a range that stops at the current last row, so new rows are always counted:
 - Total applications, active, rejected
-- A status breakdown with a count and percentage for every status in the settings
+- A status breakdown with a count and percentage for every status in the settings, including Offer, Accepted and Declined Offer
+- Active counts Offer along with Applied, Interviewing and Interviewed. Response rate counts the offer statuses as replies.
 - Referral applications (rows where Source is Referral) and their response rate
 - Response rate (applications with any reply / total) and rejection rate
 - Count of stale applications with no response past the ghosted window
@@ -58,11 +61,11 @@ Live formulas (no pasted values). Use open-ended ranges, for example `'Applicati
 
 ## Legend tab
 
-A color key with one color per status in the settings. Suggested: pink or red for Rejected, blue for Interviewed, green for Interviewing, light gray or white for Applied. Apply the colors to rows by status with conditional formatting.
+A color key with one color per status in the settings. Suggested: pink or red for Rejected, blue for Interviewed, green for Interviewing, gold for Offer, Accepted and Declined Offer, light gray or white for Applied. Apply the colors to rows by status with conditional formatting.
 
 ## Upgrading an older tracker
 
-Trackers built before version 0.5.0 may have no Scouted tab, and trackers built before 0.6.0 no Offers tab. Their Dashboard formulas may also stop at a fixed row. When `/scout` first needs the Scouted tab, or `/offer` the Offers tab, ask the user once whether to add it and its Dashboard block. If the Dashboard ranges stop at a fixed row, offer to extend them to open-ended ranges. After any change, read the Dashboard back and confirm the existing numbers did not change.
+Trackers built before version 0.5.0 may have no Scouted tab, and trackers built before 0.6.0 no Offers tab. Trackers built before 0.6.1 may lack the Offer Date and Offer Details columns and the Accepted and Declined Offer statuses; when `/offer` first needs them, ask once, then add the columns at the end of the Applications tab, add the statuses to the settings and the Status dropdown, and add their rows to the Dashboard status breakdown. Their Dashboard formulas may also stop at a fixed row. When `/scout` first needs the Scouted tab, or `/offer` the Offers tab, ask the user once whether to add it and its Dashboard block. If the Dashboard ranges stop at a fixed row, offer to extend them to open-ended ranges. After any change, read the Dashboard back and confirm the existing numbers did not change.
 
 ## Adding Referral Contact to an older tracker
 

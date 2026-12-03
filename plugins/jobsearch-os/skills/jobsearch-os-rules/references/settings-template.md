@@ -17,7 +17,8 @@ ABOUT ME
 
 TRACKER
 - Tracker Sheet ID: [paste after the tracker is created]
-- Statuses: [for example Applied, Interviewing, Interviewed, Offer, Rejected, Inactive, Withdrew]
+- Statuses: [for example Applied, Interviewing, Interviewed, Offer, Accepted, Declined Offer, Rejected, Inactive, Withdrew]
+- Offer statuses: Offer means an offer is in hand and undecided, then Accepted or Declined Offer. Fill Offer Date and a one-line Offer Details summary; full terms go on the Offers tab.
 - Referrals: Source = Referral, with the referrer's name and contact details in Referral Contact
 - Ghosted after: [60] days with no response
 - Sync: on demand only, when I say "Run"

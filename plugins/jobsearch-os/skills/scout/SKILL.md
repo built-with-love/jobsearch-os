@@ -5,7 +5,7 @@ description: >
   "check my job alerts", "any good postings today?", "find roles that fit me",
   "review my job alert emails", or when a scheduled task asks for a JobSearch OS scout.
 metadata:
-  version: "0.6.0"
+  version: "0.6.1"
 ---
 
 # Scout: surface postings worth a look

@@ -5,7 +5,7 @@ description: >
   "prep me for my interview with", "build a prep brief", "schedule a mock interview",
   "who am I meeting", or shares an interview invite.
 metadata:
-  version: "0.6.0"
+  version: "0.6.1"
 ---
 
 # Interview prep: brief and mock interview block

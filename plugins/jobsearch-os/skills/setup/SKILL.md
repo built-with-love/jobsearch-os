@@ -5,7 +5,7 @@ description: >
   "configure my job search", "start my job search setup", "build my job tracker",
   or wants to create or change their JobSearch OS settings, tracker sheet or Drive folders.
 metadata:
-  version: "0.6.0"
+  version: "0.6.1"
 ---
 
 # Set up JobSearch OS
@@ -48,7 +48,7 @@ Contact and links
 9. Gmail label for job mail. Already confirmed in "Before starting" unless skipped.
 
 Tracking
-10. Statuses to track. *Choices*: Applied, Interviewing, Interviewed, Offer, Rejected, Inactive, Withdrew (Recommended); a shorter set of Applied, Interviewing, Offer, Rejected; Custom. Keep Offer in any custom list, because `/offer` uses it.
+10. Statuses to track. *Choices*: Applied, Interviewing, Interviewed, Offer, Accepted, Declined Offer, Rejected, Inactive, Withdrew (Recommended); a shorter set of Applied, Interviewing, Offer, Accepted, Rejected; Custom. Keep Offer, Accepted and Declined Offer in any custom list, because `/offer` uses them.
 11. Ghosted window. *Choices*: 60 days (Recommended), 30 days, 45 days, 90 days.
 
 Then state, without asking, that syncs run only when the user says "Run".
